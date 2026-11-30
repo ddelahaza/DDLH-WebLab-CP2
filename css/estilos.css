@@ -1,0 +1,207 @@
+
+/* ==================================
+   DDLH WebLab - Hoja de estilos
+   ================================== */
+
+/* 1. Configuración general */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7fb;
+    color: #263445;
+    line-height: 1.6;
+}
+
+/* 2. Encabezado */
+header {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    margin: 8px 0 0;
+    font-size: 18px;
+}
+
+/* 3. Menú de navegación */
+nav {
+    background-color: #245b91;
+    padding: 12px 20px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* 4. Contenido principal */
+main {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border: 1px solid #dce5ef;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #17365d;
+    margin-top: 0;
+}
+
+h3 {
+    color: #245b91;
+}
+
+/* 5. Imagen de portada */
+#inicio img {
+    width: 100%;
+    max-width: 850px;
+    max-height: 380px;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto 0;
+    border-radius: 8px;
+}
+
+/* 6. Lista de beneficios */
+#beneficios li {
+    margin-bottom: 10px;
+}
+
+/* 7. Pie de página */
+footer {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Contenedor de las tarjetas de beneficios */
+.contenedor-tarjetas {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 20px;
+}
+
+/* Estilos individuales de cada tarjeta */
+.tarjeta {
+    flex: 1;
+    background-color: #f4f7fb;
+    border: 1px solid #dce5ef;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Elementos visuales de las tarjetas */
+.icono {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+
+/* Adaptación para dispositivos móviles */
+@media (max-width: 768px) {
+
+    .contenedor-tarjetas {
+        flex-direction: column;
+    }
+
+    nav ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+}
+
+/* Formulario de contacto */
+.formulario-contacto {
+    max-width: 600px;
+    margin-top: 25px;
+}
+
+.campo-formulario {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.campo-formulario label {
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: #17365d;
+}
+
+.campo-formulario input,
+.campo-formulario textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce5ef;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.campo-formulario input:focus,
+.campo-formulario textarea:focus {
+    outline: 2px solid #245b91;
+    border-color: #245b91;
+}
+
+.formulario-contacto button {
+    background-color: #245b91;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario-contacto button:hover {
+    background-color: #17365d;
+}

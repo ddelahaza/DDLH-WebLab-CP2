@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DDLH WebLab | Formación Tecnológica</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>DDLH WebLab</h1>
+        <p>Aprende. Crea. Transforma.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#programa">Programa académico</a></li>
+            <li><a href="#beneficios">Beneficios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="inicio">
+            <h2>Formación tecnológica para el futuro</h2>
+            <p>
+                Desarrolla tus conocimientos y habilidades digitales
+                mediante una propuesta de formación orientada al
+                aprendizaje y la tecnología.
+            </p>
+            <img src="img/portada.jpg"
+                 alt="Estudiantes aprendiendo tecnología">
+        </section>
+
+        <section id="nosotros">
+            <h2>Nosotros</h2>
+            <article>
+                <h3>Nuestra propuesta educativa</h3>
+                <p>
+                    DDLH WebLab presenta una propuesta de formación
+                    tecnológica dirigida a personas interesadas en
+                    ampliar sus conocimientos y desarrollar nuevas
+                    competencias digitales.
+                </p>
+            </article>
+        </section>
+
+        <section id="programa">
+            <h2>Programa académico</h2>
+            <article>
+                <h3>Introducción a las competencias digitales</h3>
+                <p>
+                    Una propuesta de aprendizaje orientada al
+                    conocimiento de herramientas digitales y los
+                    fundamentos del desarrollo web.
+                </p>
+            </article>
+        </section>
+
+        
+<section id="beneficios">
+    <h2>Beneficios de nuestra formación</h2>
+
+    <div class="contenedor-tarjetas">
+
+        <article class="tarjeta">
+            <div class="icono">💻</div>
+            <h3>Competencias digitales</h3>
+            <p>Desarrollo de habilidades tecnológicas para desenvolverse en entornos digitales.</p>
+        </article>
+
+        <article class="tarjeta">
+            <div class="icono">📚</div>
+            <h3>Aprendizaje práctico</h3>
+            <p>Aplicación de conocimientos mediante actividades y proyectos prácticos.</p>
+        </article>
+
+        <article class="tarjeta">
+            <div class="icono">🌐</div>
+            <h3>Desarrollo web</h3>
+            <p>Conocimiento de los fundamentos necesarios para crear páginas web.</p>
+        </article>
+
+    </div>
+</section>
+
+
+        
+<section id="contacto">
+    <h2>Contacto</h2>
+
+    <p>
+        ¿Te interesa nuestra propuesta de formación?
+        Comunícate con nosotros para obtener más información.
+    </p>
+
+    <p>Canal de atención: consultas sobre nuestra propuesta académica.</p>
+
+    <form class="formulario-contacto" id="formulario-contacto">
+        <div class="campo-formulario">
+            <label for="nombre">Nombre completo:</label>
+            <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                required
+                minlength="3"
+                maxlength="60"
+                placeholder="Ingresa tu nombre"
+            >
+        </div>
+
+        <div class="campo-formulario">
+            <label for="correo">Correo electrónico:</label>
+            <input
+                type="email"
+                id="correo"
+                name="correo"
+                required
+                placeholder="ejemplo@correo.com"
+            >
+        </div>
+
+        <div class="campo-formulario">
+            <label for="telefono">Teléfono:</label>
+            <input
+                type="tel"
+                id="telefono"
+                name="telefono"
+                required
+                pattern="[0-9]{9}"
+                maxlength="9"
+                placeholder="Ingresa 9 dígitos"
+                title="Ingresa un número de teléfono de 9 dígitos"
+            >
+        </div>
+
+        <div class="campo-formulario">
+            <label for="mensaje">Mensaje:</label>
+            <textarea
+                id="mensaje"
+                name="mensaje"
+                rows="5"
+                required
+                minlength="10"
+                maxlength="500"
+                placeholder="Escribe tu consulta"
+            ></textarea>
+        </div>
+
+        <button type="submit">Enviar consulta</button>
+        <p id="mensaje-confirmacion" role="status" aria-live="polite"></p>
+    </form>
+</section>
+
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DDLH WebLab. Proyecto académico.</p>
+    </footer>
+
+<script>
+    const formulario = document.getElementById("formulario-contacto");
+
+    formulario.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const mensaje = document.getElementById("mensaje-confirmacion");
+
+        mensaje.textContent =
+            "Validación completada correctamente. Este formulario es una demostración académica; los datos no han sido enviados ni almacenados.";
+
+        mensaje.style.color = "#16834a";
+        mensaje.style.fontWeight = "bold";
+        mensaje.style.marginTop = "15px";
+    });
+</script>
+
+</body>
+</html>
